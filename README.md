@@ -1,6 +1,5 @@
 # dcit201-assignment1-java-22452613-
 
-# DCIT 201 – Assignment 1: Object-Oriented Programming in Java
 
 Name: Nana Kwabena Tenkorang Abrah Danquah
 Student ID: 22452613
